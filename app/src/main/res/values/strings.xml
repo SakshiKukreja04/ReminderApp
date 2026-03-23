@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Smart Reminder App</string>
+    <string name="reminder_title_hint">Reminder Title</string>
+    <string name="reminder_desc_hint">Reminder Description</string>
+    <string name="reminder_time_hint">Reminder Time (e.g., 10:30 AM)</string>
+    <string name="get_location">Get Current Location</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="view_reminders">View Reminders</string>
+    <string name="location_placeholder">Latitude: -, Longitude: -</string>
+    <string-array name="status_array">
+        <item>Pending</item>
+        <item>Completed</item>
+    </string-array>
+</resources>
